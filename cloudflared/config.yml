@@ -1,0 +1,10 @@
+tunnel: pufferpanel
+# credentials-file: /etc/cloudflared/<credentials-id>.json
+
+ingress:
+  # PufferPanel
+  - hostname: <hostname>
+    service: http://pufferpanel:8080
+  
+  # Catch-all rule (required)
+  - service: http_status:404
